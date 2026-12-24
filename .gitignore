@@ -1,5 +1,24 @@
 
-.env
-data.db
+# Python
 __pycache__/
 *.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+
+# Streamlit
+.streamlit/cache/
+
+# System files
+.DS_Store
+Thumbs.db
+*.db
