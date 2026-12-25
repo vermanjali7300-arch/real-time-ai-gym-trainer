@@ -1,4 +1,3 @@
-# real-time-ai-gym-trainer
 # Real Time AI Gym Trainer
 
 Real-time AI workout coaching and form-feedback web app built with **Streamlit**, **Computer Vision**, and **LLM-assisted coaching (Groq)**. Includes a custom landing page (`landing.py` + `hehe.html`/`hehe.css`), authentication wall, exercise detectors, ML models, and session/metrics persistence.
