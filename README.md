@@ -29,3 +29,10 @@ Real Time AI Gym Trainer/
 │   └── vision/              # VideoProcessorClass & CV pipeline
 ├── static/                  # Fonts, demo video, reference images, stylesheets
 └── images/                  # UI / exercise preview assets
+##demo
+
+
+https://github.com/user-attachments/assets/3324a70a-a9a1-4ce6-b030-46b31acd4310
+
+
+
