@@ -4,7 +4,7 @@ Real-time AI workout coaching and form-feedback web app built with **Streamlit**
 ## Demo
 
 https://github.com/user-attachments/assets/3324a70a-a9a1-4ce6-b030-46b31acd4310
-## Features..
+## Features
 
 - **Real-Time Video Coaching:** Uses `streamlit-webrtc` and a video processor pipeline (`services/vision/exercise_video_processor.py`) for live webcam-based tracking.
 - **Exercise Detection & ML Models:** Modular exercise detectors (`detectors/`) and model assets (`ml_models/`).
