@@ -59,12 +59,11 @@
 
       <div class="hero-cta-row">
         <a
-          href="https://ai-realtime-gym-coach.streamlit.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn-primary"
-          id="cta-button"
-        >
+        href="javascript:void(0)"
+        onclick="[...window.parent.document.querySelectorAll('button')].find(b => b.textContent.includes('Start session'))?.click()"
+        class="btn-primary"
+        id="cta-button"
+>
           <span>Try it live</span>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
             <path
