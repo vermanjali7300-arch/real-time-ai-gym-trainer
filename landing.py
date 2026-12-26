@@ -19,6 +19,9 @@ def show_landing():
     css = (FOLDER / "hehe.css").read_text(encoding="utf-8")
     html = html.replace("</head>", f"<style>{css}</style></head>")
     html = html.replace("</body>", SCROLL_JS + "</body>")
+    for img in (FOLDER / "static").glob("*.png"):
+        data = base64.b64encode(img.read_bytes()).decode()
+        html = html.replace(f"/app/static/{img.name}", f"data:image/png;base64,{data}")
     video = FOLDER / "static" / "demo.mp4"
     if video.exists():
         data = base64.b64encode(video.read_bytes()).decode()
@@ -37,3 +40,5 @@ def show_landing():
     </style>
     """, unsafe_allow_html=True)
     components.html(html, height=700, scrolling=True)
+    
+   
